@@ -1,0 +1,1 @@
+GitHub Pages公開手順\n1. index.htmlをリポジトリ直下にアップロード\n2. Settings > Pages\n3. Deploy from a branch / main / (root) を選びSave\n4. https://ユーザー名.github.io/リポジトリ名/ を開く\n
